@@ -1,0 +1,6 @@
+Mod: Sayi  Analizi   | Skor: 22 Deneme
+Mod: Yakin-Uzak      | Skor: 4 Deneme
+Mod: Sayi  Analizi   | Skor: 10 Deneme
+Mod: Yakin-Uzak      | Skor: 15 Deneme
+Mod: Yakin-Uzak      | Skor: 12 Deneme
+Mod: Yakin-Uzak      | Skor: 22 Deneme
